@@ -33,8 +33,8 @@ GitHub Secrets (значения не в репозитории): `SSH_HOST`, `S
 ## Хостинг
 
 - RSA shared hosting (ispmanager), сайт `iloyou.ibuildrun.ru`: Let's Encrypt, HTTPS, PHP 8.4 FastCGI.
-- Webroot: `<webroot>`; сборка Pages — только статика.
-- Бот: `<bot-path>` (вне webroot), `.env` с правами 600, PM2 `novaskill-bot` под Node 24.
+- Webroot: каталог сайта на хостинге; сборка Pages — только статика.
+- Бот: отдельный каталог вне webroot, `.env` с правами 600, PM2 `novaskill-bot` под Node 24.
 - Деплой идёт по SSH-ключу из GitHub Secret; паролей в репозитории нет.
 - Страница кейсов со скринкастами: https://iloyou.ibuildrun.ru/cases/ (вне CI-артефакта, исключена из rsync --delete).
 
